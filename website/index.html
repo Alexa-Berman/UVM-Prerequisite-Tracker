@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Course Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+
+
+    <!-- Mermaid -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <!-- Analytics-->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="2d8107d2-503b-450e-b15b-796fafde2064"></script>
+</head>
+
+<body>
+    <h2>Course Prerequisite Viewer</h2>
+    <p class="disclaimer">Not affiliated with the University of Vermont <br>
+        <a href="feedback.html">Any issues? Click here!</a>
+    </p>
+    <div class="mainContent">
+        <div class="container">
+            <p>Enter course in the format of XX0000, with XX representing the course 
+                <br>abreviation (Ex: BUS) and 0000 being the course number, 
+                with <strong>no spaces.</strong></p>
+            <input id="courseInput" placeholder="Course Code (XX0000)"/>
+            <button onclick="search()">Enter</button>
+            <p>A line with an arrow represents a prereqisite, and a dotted line <br>
+                means that you have a choice between multiple courses</p>
+        </div>
+
+        
+        <!-- Graph -->
+        <div id="graphDiv" class="graph"></div>
+
+        
+        <!-- Define Module before loading prereq.js -->
+        <script>
+            var Module = {
+                onRuntimeInitialized: function () {
+                    console.log("WASM Ready");
+                    window.wasmReady = true;
+                },
+            };
+        </script>
+
+        <!-- WASM -->
+        <script src="prereq.js"></script>
+
+        <!-- Javascript call -->
+        <script src="app.js"></script>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Unofficial UVM Prereqisite Tracker</p>
+            <p>Contact Me: alexa.uvm28@gmail.com</p>
+            <a href="https://github.com/Alexa-Berman/UVM-Prerequisite-Tracker">Github (Link not currently active)</a>
+        </div>
+    </footer>
+</body>
+
+
+</html>

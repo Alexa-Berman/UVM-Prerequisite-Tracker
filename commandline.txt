@@ -1,0 +1,8 @@
+em++ cpp/main.cpp cpp/Course.cpp cpp/Subject.cpp cpp/CourseCatalog.cpp cpp/User.cpp \
+-O3 \
+-s EXPORTED_FUNCTIONS="['_buildMermaid', '_getCourseInfo']" \
+-s EXPORTED_RUNTIME_METHODS="['ccall']" \
+--preload-file website/files@files \
+-o website/prereq.js
+
+

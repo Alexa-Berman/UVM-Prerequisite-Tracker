@@ -1,0 +1,145 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Header';
+    font-style: normal;
+    font-weight: 400;
+    src: url('Staatliches/Staatliches-Regular.ttf') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'Regular';
+    font-style: normal;
+    font-weight: 400;
+    src: url('Funnel_Sans/static/FunnelSans-Light.ttf') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h2 {
+    font-family: Header, sans-serif;
+    text-align: center;
+    background-color: #bf9acaff;
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -10px;
+    font-size: 50px;
+    padding: 10px;
+    color: #41393eff;
+}
+
+.disclaimer {
+    font-family: Header, sans-serif;
+    text-align: center;
+    background-color: white;
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -50px;
+    font-size: 20px;
+    color: #bf9acaff;
+    background-color: rgb(243, 212, 253);
+    height: fit-content
+}
+
+.container {
+    font-family: Regular, sans-serif;
+    align-items: first baseline;
+    text-align: center;
+    display: block;
+    color: #41393eff;
+    border: 5px solid #c7e8f3ff;
+    padding: 10px;
+    width: fit-content;
+    background-color: rgb(228, 246, 252);
+    margin: -10px;
+    padding-top:-30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.graph {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+
+}
+
+.graph svg {
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    margin-top: 10px;
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #eda2c0ff;
+    background-color: white;
+}
+
+.googleForm{
+    text-align: center;
+}
+footer {
+    background-color: #8e4162ff;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+
+    /* THIS IS THE MAGIC LINE */
+    margin-top: auto;
+
+    width: 100%;
+}
+
+footer a {
+    color: #4da6ff;
+    /* Makes links a nice light blue */
+    text-decoration: none;
+    /* Removes the underline */
+}
+
+footer a:hover {
+    text-decoration: underline;
+    /* Adds underline back when hovering */
+}
+
+.tooltip {
+    position: fixed;
+    background: #1e1e1e;
+    color: white;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    max-width: 260px;
+
+    pointer-events: none;
+    z-index: 1000;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/*
+html, body {
+    margin: 0;
+    padding: 0;
+}
+canvas {
+    display: block;
+}
+*/
+
+/*
+CSS HEX 
+--pale-sky: #c7e8f3ff; blue
+--wisteria: #bf9acaff; purple
+--vintage-berry: #8e4162ff; red-ish pink
+--graphite: #41393eff; dark purple
+--pink-mist: #eda2c0ff; pink
+*/
